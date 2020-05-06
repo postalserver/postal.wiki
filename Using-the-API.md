@@ -1,6 +1,6 @@
 The HTTP API allows you to send messages to us using JSON over HTTP. You can either talk to the API using your current HTTP library or you can use one of the pre-built libraries.
 
-[Full API documentation](https://atech.github.io/postal-api)
+[Full API documentation](https://krystal.github.io/postal-api)
 
 # General API Instructions
 
@@ -29,8 +29,8 @@ There are two ways to send a message - you can either provide each attribute nee
 
 Full details about these two methods can be found in our API documentation:
 
-* [Sending a message](https://atech.github.io/postal-api/controllers/send/message)
-* [Sending an RFC 2822 message](https://atech.github.io/postal-api/controllers/send/raw)
+* [Sending a message](https://krystal.github.io/postal-api/controllers/send/message)
+* [Sending an RFC 2822 message](https://krystal.github.io/postal-api/controllers/send/raw)
 
 For both these methods, the API will return the same information as the result. It will contain the `message_id` of the message that was sent plus a `messages` hash with the IDs of the messages that were sent by the server to each recipient.
 
